@@ -29,4 +29,4 @@ If y represents the dependent variable and x the independent variable, this rela
 
 # Output 
 The Correlation and regression for data analysis of objects from feeder using probability distribution are calculated. 
-# Github Source: https://github.com/Rifana11/Correlation_Regression.git
+# Github Source: https://github.com/dhivyarajarm/Correlation_Regression.git
